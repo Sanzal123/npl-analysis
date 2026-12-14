@@ -114,8 +114,8 @@ bowl["economy"] = (bowl["runs"] / bowl["balls"] * 6).round(2)
 bat["team"] = latest_team(balls, "batter", "batting_team")
 bowl["team"] = latest_team(balls, "bowler", "bowling_team")
 
-teams_tab, bat_tab, bowl_tab, over_tab = st.tabs(
-    ["Teams", "Batting", "Bowling", "Over by over"])
+teams_tab, bat_tab, bowl_tab, over_tab, race_tab, insight_tab, compare_tab = st.tabs(
+    ["Teams", "Batting", "Bowling", "Over by over", "3D animation", "Insights", "Compare batters"])
 
 with teams_tab:
     names = sorted(set(matches["team1"]) | set(matches["team2"]))
@@ -165,3 +165,58 @@ with over_tab:
         xaxis_title="Over", yaxis=dict(title="Season", dtick=1),
         zaxis_title="Runs per over"))
     st.plotly_chart(fig, use_container_width=True)
+
+with race_tab:
+    st.caption("Press Play to watch the 10 leading run scorers build their totals match day by match day.")
+    leaders = bat.nlargest(10, "runs").index
+    daily = balls[balls["batter"].isin(leaders)].groupby(["date", "batter"])[
+        ["batter_runs", "faced", "six"]].sum()
+    full = pd.MultiIndex.from_product([sorted(balls["date"].unique()), leaders],
+                                      names=["date", "batter"])
+    race = daily.reindex(full, fill_value=0).astype(int).groupby(level="batter").cumsum().reset_index()
+    race["strike_rate"] = (race["batter_runs"] / race["faced"].clip(lower=1) * 100).round(1)
+    fig = px.scatter_3d(
+        race, x="batter_runs", y="strike_rate", z="six", color="batter", text="batter",
+        animation_frame="date", animation_group="batter", height=700,
+        range_x=[0, race["batter_runs"].max() * 1.1], range_y=[0, 220],
+        range_z=[0, race["six"].max() + 2],
+        labels={"batter_runs": "Runs", "strike_rate": "Strike rate", "six": "Sixes"})
+    st.plotly_chart(fig, use_container_width=True)
+
+with insight_tab:
+    st.subheader("Run rate by phase")
+    phase = pd.cut(balls["over"], [0, 6, 15, 20],
+                   labels=["Powerplay (1-6)", "Middle (7-15)", "Death (16-20)"])
+    grouped = balls.groupby([phase, "batting_team"], observed=True)
+    rr = (grouped["total_runs"].sum() / grouped["legal"].sum() * 6).round(2)
+    rr = rr.rename("run_rate").reset_index()
+    st.plotly_chart(px.bar(rr, x="batting_team", y="run_rate", color="over", barmode="group"),
+                    use_container_width=True)
+
+    chasers = balls[balls["inning"] == 2].groupby("match_id")["batting_team"].first()
+    result = matches.set_index("match_id")["winner"].dropna()
+    common = chasers.index.intersection(result.index)
+    st.metric("Matches won by the chasing side",
+              f"{(chasers[common] == result[common]).mean() * 100:.1f}%")
+
+    st.subheader("Head to head: wins of the row team against the column team")
+    games = matches.dropna(subset=["winner"])
+    loser = games["team2"].where(games["winner"] == games["team1"], games["team1"])
+    grid = pd.crosstab(games["winner"], loser)
+    st.plotly_chart(px.imshow(grid, text_auto=True, color_continuous_scale="Reds",
+                              labels=dict(x="Beaten team", y="Winner", color="Wins")),
+                    use_container_width=True)
+
+with compare_tab:
+    names = bat.sort_values("runs", ascending=False).index.tolist()
+    chosen = st.multiselect("Batters to compare", names, default=names[:3])
+    if chosen:
+        show_players(bat.loc[chosen].reset_index(), "batter")
+        picked = balls[balls["batter"].isin(chosen)]
+        per_over = picked.groupby(["batter", "over"])[["batter_runs", "faced"]].sum()
+        per_over = per_over["batter_runs"].groupby(level=0).cumsum().rename("runs").reset_index()
+        st.plotly_chart(px.line_3d(per_over, x="over", y="batter", z="runs",
+                                   color="batter", height=600), use_container_width=True)
+        st.caption("Total runs each batter has scored up to each over of an innings.")
+    else:
+        st.info("Choose at least one batter.")
