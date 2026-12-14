@@ -1,0 +1,3335 @@
+{
+  "meta": {
+    "data_version": "1.3.0",
+    "created": "2026-11-13",
+    "revision": 1
+  },
+  "info": {
+    "balls_per_over": 6,
+    "city": "Kirtipur",
+    "dates": [
+      "2026-11-09"
+    ],
+    "event": {
+      "name": "Nepal Premier League",
+      "match_number": 19
+    },
+    "gender": "male",
+    "match_type": "T20",
+    "officials": {
+      "match_referees": [
+        "Mohammed Shafique"
+      ],
+      "reserve_umpires": [
+        "HR Bhatta"
+      ],
+      "tv_umpires": [
+        "Masudur Rahman"
+      ],
+      "umpires": [
+        "DN Subedi",
+        "RMPJ Rambukwella"
+      ]
+    },
+    "outcome": {
+      "winner": "Pokhara Avengers",
+      "by": {
+        "runs": 63
+      }
+    },
+    "overs": 20,
+    "player_of_match": [
+      "YS Samra"
+    ],
+    "players": {
+      "Pokhara Avengers": [
+        "YS Samra",
+        "Mahedi Hasan",
+        "K Bhurtel",
+        "Sunny BK",
+        "C Karunaratne",
+        "K Thagunna",
+        "Arjun Kumal",
+        "A Gharti",
+        "D Lakshan",
+        "Bipin Khatri",
+        "BR Magar"
+      ],
+      "Karnali Yaks": [
+        "Ariful Islam",
+        "Jishan Alam",
+        "MRJ Watt",
+        "Deepak Dumre",
+        "DA Miller",
+        "P Sarraf",
+        "Gulsan Jha",
+        "Sompal Kami",
+        "NK Yadav",
+        "Surya Tamang",
+        "Y Khatri"
+      ]
+    },
+    "registry": {
+      "people": {
+        "A Gharti": "0b62d391",
+        "Ariful Islam": "bd9b6cc3",
+        "Arjun Kumal": "2f7a41f8",
+        "BR Magar": "dea182b5",
+        "Bipin Khatri": "6e21867e",
+        "C Karunaratne": "fb3e0d39",
+        "D Lakshan": "0a2184d9",
+        "DA Miller": "d67d5f00",
+        "DN Subedi": "fb0a571f",
+        "Deepak Dumre": "e2acb37d",
+        "Gulsan Jha": "9811e35e",
+        "HR Bhatta": "b60ca723",
+        "Jishan Alam": "86e22dd4",
+        "K Bhurtel": "e3386c8a",
+        "K Thagunna": "97d86e77",
+        "MRJ Watt": "1252f71a",
+        "Mahedi Hasan": "9dad0f2e",
+        "Masudur Rahman": "9581ac6b",
+        "Mohammed Shafique": "a9ca87b8",
+        "NK Yadav": "737e595d",
+        "P Sarraf": "82294960",
+        "RMPJ Rambukwella": "13fa6ffc",
+        "Sompal Kami": "1adb8ee8",
+        "Sunny BK": "54b5d60a",
+        "Surya Tamang": "579f2447",
+        "Y Khatri": "0d705d2d",
+        "YS Samra": "d02c40ab"
+      },
+      "venues": {
+        "Tribhuvan University International Cricket Ground, Kirtipur": "6056f871"
+      }
+    },
+    "season": "2026/27",
+    "team_type": "club",
+    "teams": [
+      "Pokhara Avengers",
+      "Karnali Yaks"
+    ],
+    "toss": {
+      "decision": "bat",
+      "winner": "Pokhara Avengers"
+    },
+    "venue": "Tribhuvan University International Cricket Ground, Kirtipur"
+  },
+  "innings": [
+    {
+      "team": "Pokhara Avengers",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "YS Samra",
+              "bowler": "P Sarraf",
+              "non_striker": "Mahedi Hasan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "Mahedi Hasan",
+              "bowler": "P Sarraf",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "Mahedi Hasan",
+              "bowler": "P Sarraf",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "YS Samra",
+              "bowler": "P Sarraf",
+              "non_striker": "Mahedi Hasan",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "YS Samra",
+              "bowler": "P Sarraf",
+              "non_striker": "Mahedi Hasan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "YS Samra",
+              "bowler": "P Sarraf",
+              "non_striker": "Mahedi Hasan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "YS Samra",
+              "bowler": "Sompal Kami",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "Mahedi Hasan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "Mahedi Hasan",
+              "bowler": "Sompal Kami",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "Mahedi Hasan",
+              "bowler": "Sompal Kami",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "Mahedi Hasan",
+              "bowler": "Sompal Kami",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "Mahedi Hasan",
+              "bowler": "Sompal Kami",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "YS Samra",
+              "bowler": "Sompal Kami",
+              "non_striker": "Mahedi Hasan",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "Mahedi Hasan",
+              "bowler": "P Sarraf",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "Mahedi Hasan",
+              "bowler": "P Sarraf",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "YS Samra",
+              "bowler": "P Sarraf",
+              "non_striker": "Mahedi Hasan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "YS Samra",
+              "bowler": "P Sarraf",
+              "non_striker": "Mahedi Hasan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "YS Samra",
+              "bowler": "P Sarraf",
+              "non_striker": "Mahedi Hasan",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "YS Samra",
+              "bowler": "P Sarraf",
+              "non_striker": "Mahedi Hasan",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "Mahedi Hasan",
+              "bowler": "NK Yadav",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "Mahedi Hasan",
+              "bowler": "NK Yadav",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "Mahedi Hasan",
+              "bowler": "NK Yadav",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "Mahedi Hasan",
+              "bowler": "NK Yadav",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "YS Samra",
+              "bowler": "NK Yadav",
+              "non_striker": "Mahedi Hasan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "Mahedi Hasan",
+              "bowler": "NK Yadav",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "Mahedi Hasan",
+              "bowler": "Sompal Kami",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "Mahedi Hasan",
+              "bowler": "Sompal Kami",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "Mahedi Hasan",
+              "bowler": "Sompal Kami",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Mahedi Hasan",
+                  "fielders": [
+                    {
+                      "name": "Ariful Islam"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "K Bhurtel",
+              "bowler": "Sompal Kami",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "K Bhurtel",
+              "bowler": "Sompal Kami",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "K Bhurtel",
+              "bowler": "Sompal Kami",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "YS Samra",
+              "bowler": "MRJ Watt",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "YS Samra",
+              "bowler": "MRJ Watt",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "YS Samra",
+              "bowler": "MRJ Watt",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "YS Samra",
+              "bowler": "MRJ Watt",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "K Bhurtel",
+              "bowler": "MRJ Watt",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "YS Samra",
+              "bowler": "MRJ Watt",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "YS Samra",
+              "bowler": "P Sarraf",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "YS Samra",
+              "bowler": "P Sarraf",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "K Bhurtel",
+              "bowler": "P Sarraf",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "K Bhurtel",
+              "bowler": "P Sarraf",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "YS Samra",
+              "bowler": "P Sarraf",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "K Bhurtel",
+              "bowler": "P Sarraf",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "K Bhurtel",
+              "bowler": "MRJ Watt",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "K Bhurtel",
+              "bowler": "MRJ Watt",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "K Bhurtel",
+              "bowler": "MRJ Watt",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "K Bhurtel",
+              "bowler": "MRJ Watt",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "YS Samra",
+              "bowler": "MRJ Watt",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "K Bhurtel",
+              "bowler": "MRJ Watt",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "YS Samra",
+              "bowler": "Jishan Alam",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "YS Samra",
+              "bowler": "Jishan Alam",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "YS Samra",
+              "bowler": "Jishan Alam",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "YS Samra",
+              "bowler": "Jishan Alam",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "YS Samra",
+              "bowler": "Jishan Alam",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "YS Samra",
+              "bowler": "Jishan Alam",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "K Bhurtel",
+              "bowler": "Y Khatri",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "K Bhurtel",
+              "bowler": "Y Khatri",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "K Bhurtel",
+              "bowler": "Y Khatri",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "YS Samra",
+              "bowler": "Y Khatri",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "YS Samra",
+              "bowler": "Y Khatri",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "K Bhurtel",
+              "bowler": "Y Khatri",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "K Bhurtel",
+              "bowler": "NK Yadav",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "YS Samra",
+              "bowler": "NK Yadav",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "YS Samra",
+              "bowler": "NK Yadav",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "YS Samra",
+              "bowler": "NK Yadav",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "K Bhurtel",
+              "bowler": "NK Yadav",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "YS Samra",
+              "bowler": "NK Yadav",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "K Bhurtel",
+              "bowler": "NK Yadav",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "YS Samra",
+              "bowler": "Surya Tamang",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "YS Samra",
+              "bowler": "Surya Tamang",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "YS Samra",
+              "bowler": "Surya Tamang",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "YS Samra",
+              "bowler": "Surya Tamang",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "YS Samra",
+              "bowler": "Surya Tamang",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "K Bhurtel",
+              "bowler": "Surya Tamang",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "YS Samra",
+              "bowler": "Surya Tamang",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "YS Samra",
+              "bowler": "Gulsan Jha",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "YS Samra",
+              "bowler": "Gulsan Jha",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "YS Samra",
+              "bowler": "Gulsan Jha",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "YS Samra",
+              "bowler": "Gulsan Jha",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "K Bhurtel",
+              "bowler": "Gulsan Jha",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "K Bhurtel",
+              "bowler": "Gulsan Jha",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "K Bhurtel",
+              "bowler": "Gulsan Jha",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "K Bhurtel",
+              "bowler": "Gulsan Jha",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "K Bhurtel",
+              "bowler": "MRJ Watt",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "K Bhurtel",
+              "bowler": "MRJ Watt",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "K Bhurtel",
+              "bowler": "MRJ Watt",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "K Bhurtel",
+              "bowler": "MRJ Watt",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "YS Samra",
+              "bowler": "MRJ Watt",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "YS Samra",
+              "bowler": "MRJ Watt",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "YS Samra",
+              "bowler": "Sompal Kami",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "YS Samra",
+              "bowler": "Sompal Kami",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "YS Samra",
+              "bowler": "Sompal Kami",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "YS Samra",
+              "bowler": "Sompal Kami",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "K Bhurtel",
+              "bowler": "Sompal Kami",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "YS Samra",
+              "bowler": "Sompal Kami",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "YS Samra",
+              "bowler": "MRJ Watt",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "K Bhurtel",
+              "bowler": "MRJ Watt",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "K Bhurtel",
+              "bowler": "MRJ Watt",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "K Bhurtel",
+              "bowler": "MRJ Watt",
+              "non_striker": "YS Samra",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "YS Samra",
+              "bowler": "MRJ Watt",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "YS Samra",
+                  "fielders": [
+                    {
+                      "name": "Ariful Islam"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "Sunny BK",
+              "bowler": "MRJ Watt",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "Sunny BK",
+              "bowler": "NK Yadav",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "Sunny BK",
+              "bowler": "NK Yadav",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "K Bhurtel",
+              "bowler": "NK Yadav",
+              "extras": {
+                "byes": 2
+              },
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 0,
+                "extras": 2,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "K Bhurtel",
+              "bowler": "NK Yadav",
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "K Bhurtel",
+              "bowler": "NK Yadav",
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "Sunny BK",
+              "bowler": "NK Yadav",
+              "non_striker": "K Bhurtel",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "K Bhurtel",
+              "bowler": "Sompal Kami",
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "K Bhurtel",
+              "bowler": "Sompal Kami",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "K Bhurtel",
+              "bowler": "Sompal Kami",
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "K Bhurtel",
+              "bowler": "Sompal Kami",
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "K Bhurtel",
+              "bowler": "Sompal Kami",
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "K Bhurtel",
+              "bowler": "Sompal Kami",
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "K Bhurtel",
+                  "fielders": [
+                    {
+                      "name": "Deepak Dumre"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "C Karunaratne",
+              "bowler": "Sompal Kami",
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "C Karunaratne",
+              "bowler": "NK Yadav",
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "C Karunaratne",
+              "bowler": "NK Yadav",
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "C Karunaratne",
+              "bowler": "NK Yadav",
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "C Karunaratne",
+              "bowler": "NK Yadav",
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "C Karunaratne",
+              "bowler": "NK Yadav",
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "C Karunaratne",
+              "bowler": "NK Yadav",
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 19,
+          "deliveries": [
+            {
+              "actual_delivery": "19.1",
+              "batter": "C Karunaratne",
+              "bowler": "Gulsan Jha",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.1",
+              "batter": "C Karunaratne",
+              "bowler": "Gulsan Jha",
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "C Karunaratne",
+              "bowler": "Gulsan Jha",
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.3",
+              "batter": "Sunny BK",
+              "bowler": "Gulsan Jha",
+              "non_striker": "C Karunaratne",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "19.4",
+              "batter": "Sunny BK",
+              "bowler": "Gulsan Jha",
+              "non_striker": "C Karunaratne",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.5",
+              "batter": "C Karunaratne",
+              "bowler": "Gulsan Jha",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.5",
+              "batter": "C Karunaratne",
+              "bowler": "Gulsan Jha",
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "19.6",
+              "batter": "C Karunaratne",
+              "bowler": "Gulsan Jha",
+              "non_striker": "Sunny BK",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ]
+    },
+    {
+      "team": "Karnali Yaks",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "Ariful Islam",
+              "bowler": "C Karunaratne",
+              "non_striker": "Jishan Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "Ariful Islam",
+              "bowler": "C Karunaratne",
+              "non_striker": "Jishan Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "Ariful Islam",
+              "bowler": "C Karunaratne",
+              "non_striker": "Jishan Alam",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "Ariful Islam",
+              "bowler": "C Karunaratne",
+              "non_striker": "Jishan Alam",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "Ariful Islam",
+              "bowler": "C Karunaratne",
+              "non_striker": "Jishan Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "Ariful Islam",
+              "bowler": "C Karunaratne",
+              "non_striker": "Jishan Alam",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "Ariful Islam",
+              "bowler": "D Lakshan",
+              "non_striker": "Jishan Alam",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "Ariful Islam",
+              "bowler": "D Lakshan",
+              "extras": {
+                "noballs": 1
+              },
+              "non_striker": "Jishan Alam",
+              "runs": {
+                "batter": 6,
+                "extras": 1,
+                "total": 7
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "Ariful Islam",
+              "bowler": "D Lakshan",
+              "non_striker": "Jishan Alam",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "Jishan Alam",
+              "bowler": "D Lakshan",
+              "non_striker": "Ariful Islam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Jishan Alam",
+                  "fielders": [
+                    {
+                      "name": "Arjun Kumal"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "MRJ Watt",
+              "bowler": "D Lakshan",
+              "non_striker": "Ariful Islam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "MRJ Watt",
+              "bowler": "D Lakshan",
+              "non_striker": "Ariful Islam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "MRJ Watt",
+              "bowler": "D Lakshan",
+              "non_striker": "Ariful Islam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "Ariful Islam",
+              "bowler": "K Bhurtel",
+              "non_striker": "MRJ Watt",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "Ariful Islam",
+              "bowler": "K Bhurtel",
+              "non_striker": "MRJ Watt",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "Ariful Islam",
+              "bowler": "K Bhurtel",
+              "non_striker": "MRJ Watt",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "Ariful Islam",
+              "bowler": "K Bhurtel",
+              "non_striker": "MRJ Watt",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Ariful Islam",
+                  "fielders": [
+                    {
+                      "name": "C Karunaratne"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "Deepak Dumre",
+              "bowler": "K Bhurtel",
+              "non_striker": "MRJ Watt",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "Deepak Dumre",
+              "bowler": "K Bhurtel",
+              "non_striker": "MRJ Watt",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "MRJ Watt",
+              "bowler": "D Lakshan",
+              "non_striker": "Deepak Dumre",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "MRJ Watt",
+              "bowler": "D Lakshan",
+              "non_striker": "Deepak Dumre",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "MRJ Watt",
+              "bowler": "D Lakshan",
+              "non_striker": "Deepak Dumre",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "MRJ Watt",
+              "bowler": "D Lakshan",
+              "non_striker": "Deepak Dumre",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "MRJ Watt",
+              "bowler": "D Lakshan",
+              "non_striker": "Deepak Dumre",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "MRJ Watt",
+              "bowler": "D Lakshan",
+              "non_striker": "Deepak Dumre",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "MRJ Watt",
+              "bowler": "K Bhurtel",
+              "non_striker": "Deepak Dumre",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "MRJ Watt",
+              "bowler": "K Bhurtel",
+              "non_striker": "Deepak Dumre",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "Deepak Dumre",
+              "bowler": "K Bhurtel",
+              "non_striker": "MRJ Watt",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "Deepak Dumre",
+              "bowler": "K Bhurtel",
+              "non_striker": "MRJ Watt",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "Deepak Dumre",
+              "bowler": "K Bhurtel",
+              "non_striker": "MRJ Watt",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "Deepak Dumre",
+              "bowler": "K Bhurtel",
+              "non_striker": "MRJ Watt",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "MRJ Watt",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "Deepak Dumre",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "MRJ Watt",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "Deepak Dumre",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "MRJ Watt",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "Deepak Dumre",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "MRJ Watt",
+                  "fielders": [
+                    {
+                      "name": "K Thagunna"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "DA Miller",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "Deepak Dumre",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "Deepak Dumre",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "DA Miller",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Deepak Dumre",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "P Sarraf",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "DA Miller",
+              "review": {
+                "by": "Pokhara Avengers",
+                "umpire": "DN Subedi",
+                "batter": "P Sarraf",
+                "decision": "struck down"
+              },
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "DA Miller",
+              "bowler": "C Karunaratne",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "DA Miller",
+              "bowler": "C Karunaratne",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "DA Miller",
+              "bowler": "C Karunaratne",
+              "extras": {
+                "wides": 5
+              },
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 0,
+                "extras": 5,
+                "total": 5
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "DA Miller",
+              "bowler": "C Karunaratne",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "DA Miller",
+              "bowler": "C Karunaratne",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "DA Miller",
+              "bowler": "C Karunaratne",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "DA Miller",
+              "bowler": "C Karunaratne",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "DA Miller",
+              "bowler": "C Karunaratne",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "P Sarraf",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "DA Miller",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "DA Miller",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "DA Miller",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "DA Miller",
+                  "fielders": [
+                    {
+                      "name": "C Karunaratne"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "Gulsan Jha",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "P Sarraf",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "Gulsan Jha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "Gulsan Jha",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Gulsan Jha",
+              "bowler": "Bipin Khatri",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Gulsan Jha",
+                  "fielders": [
+                    {
+                      "name": "K Thagunna"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "Sompal Kami",
+              "bowler": "Bipin Khatri",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "P Sarraf",
+              "bowler": "Bipin Khatri",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "P Sarraf",
+              "bowler": "Bipin Khatri",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "Sompal Kami",
+              "bowler": "Bipin Khatri",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "P Sarraf",
+              "bowler": "Bipin Khatri",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "Sompal Kami",
+              "bowler": "Sunny BK",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "P Sarraf",
+              "bowler": "Sunny BK",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "P Sarraf",
+              "bowler": "Sunny BK",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "Sompal Kami",
+              "bowler": "Sunny BK",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "P Sarraf",
+              "bowler": "Sunny BK",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "P Sarraf",
+              "bowler": "Sunny BK",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "Sompal Kami",
+              "bowler": "Sunny BK",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "P Sarraf",
+              "bowler": "Bipin Khatri",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "Sompal Kami",
+              "bowler": "Bipin Khatri",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "Sompal Kami",
+              "bowler": "Bipin Khatri",
+              "extras": {
+                "wides": 2
+              },
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 0,
+                "extras": 2,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "P Sarraf",
+              "bowler": "Bipin Khatri",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "P Sarraf",
+              "bowler": "Bipin Khatri",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "P Sarraf",
+              "bowler": "Bipin Khatri",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "Sompal Kami",
+              "bowler": "Bipin Khatri",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "P Sarraf",
+              "bowler": "Bipin Khatri",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "Sompal Kami",
+              "bowler": "K Bhurtel",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "P Sarraf",
+              "bowler": "K Bhurtel",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "P Sarraf",
+              "bowler": "K Bhurtel",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "P Sarraf",
+              "bowler": "K Bhurtel",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "Sompal Kami",
+              "bowler": "K Bhurtel",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "P Sarraf",
+              "bowler": "K Bhurtel",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "Sompal Kami",
+              "bowler": "D Lakshan",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "P Sarraf",
+              "bowler": "D Lakshan",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "P Sarraf",
+              "bowler": "D Lakshan",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "P Sarraf",
+              "bowler": "D Lakshan",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "Sompal Kami",
+              "bowler": "D Lakshan",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "P Sarraf",
+              "bowler": "D Lakshan",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "Sompal Kami",
+              "bowler": "Mahedi Hasan",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.1",
+              "batter": "Sompal Kami",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "Sompal Kami",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "P Sarraf",
+              "bowler": "Mahedi Hasan",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "Sompal Kami",
+              "review": {
+                "by": "Pokhara Avengers",
+                "umpire": "DN Subedi",
+                "batter": "P Sarraf",
+                "decision": "struck down"
+              },
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "Sompal Kami",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "Sompal Kami",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "Sompal Kami",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "P Sarraf",
+              "bowler": "Bipin Khatri",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.1",
+              "batter": "P Sarraf",
+              "bowler": "Bipin Khatri",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.1",
+              "batter": "P Sarraf",
+              "bowler": "Bipin Khatri",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "P Sarraf",
+              "bowler": "Bipin Khatri",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "P Sarraf",
+              "bowler": "Bipin Khatri",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "P Sarraf",
+              "bowler": "Bipin Khatri",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "Sompal Kami",
+              "bowler": "Bipin Khatri",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "Sompal Kami",
+              "bowler": "Bipin Khatri",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "P Sarraf",
+              "bowler": "Bipin Khatri",
+              "non_striker": "Sompal Kami",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "Sompal Kami",
+              "bowler": "Bipin Khatri",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Sompal Kami",
+                  "kind": "obstructing the field"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "P Sarraf",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "NK Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "P Sarraf",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "NK Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "NK Yadav",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "NK Yadav",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "P Sarraf",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "NK Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "NK Yadav",
+              "bowler": "Mahedi Hasan",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "P Sarraf",
+              "bowler": "D Lakshan",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "NK Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.1",
+              "batter": "P Sarraf",
+              "bowler": "D Lakshan",
+              "extras": {
+                "noballs": 1
+              },
+              "non_striker": "NK Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.1",
+              "batter": "P Sarraf",
+              "bowler": "D Lakshan",
+              "non_striker": "NK Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "NK Yadav",
+              "bowler": "D Lakshan",
+              "non_striker": "P Sarraf",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "P Sarraf",
+              "bowler": "D Lakshan",
+              "non_striker": "NK Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "P Sarraf",
+                  "fielders": [
+                    {
+                      "name": "K Bhurtel"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "Surya Tamang",
+              "bowler": "D Lakshan",
+              "non_striker": "NK Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "NK Yadav",
+              "bowler": "D Lakshan",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "Surya Tamang",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "Surya Tamang",
+              "bowler": "D Lakshan",
+              "non_striker": "NK Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "Surya Tamang",
+              "bowler": "K Bhurtel",
+              "non_striker": "NK Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "NK Yadav",
+              "bowler": "K Bhurtel",
+              "non_striker": "Surya Tamang",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "Surya Tamang",
+              "bowler": "K Bhurtel",
+              "non_striker": "NK Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "NK Yadav",
+              "bowler": "K Bhurtel",
+              "non_striker": "Surya Tamang",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "NK Yadav",
+                  "fielders": [
+                    {
+                      "name": "Mahedi Hasan"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "Y Khatri",
+              "bowler": "K Bhurtel",
+              "non_striker": "Surya Tamang",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "Surya Tamang",
+              "bowler": "K Bhurtel",
+              "non_striker": "Y Khatri",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "Surya Tamang",
+              "bowler": "Bipin Khatri",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Y Khatri",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.1",
+              "batter": "Surya Tamang",
+              "bowler": "Bipin Khatri",
+              "non_striker": "Y Khatri",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "Surya Tamang",
+              "bowler": "Bipin Khatri",
+              "non_striker": "Y Khatri",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "Surya Tamang",
+              "bowler": "Bipin Khatri",
+              "non_striker": "Y Khatri",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Surya Tamang",
+                  "fielders": [
+                    {
+                      "name": "K Bhurtel"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ],
+      "target": {
+        "overs": 20,
+        "runs": 218
+      }
+    }
+  ]
+}

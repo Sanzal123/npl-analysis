@@ -1,0 +1,95 @@
+match_id,date,season,team1,team2,toss_winner,toss_decision,winner,result,win_by_runs,win_by_wickets,player_of_match
+1462596,2024-11-30,1,Biratnagar Kings,Janakpur Bolts,Janakpur Bolts,field,Janakpur Bolts,win,,8.0,BKEL Milantha
+1462640,2024-12-02,1,Kathmandu Gorkhas,Chitwan Rhinos,Chitwan Rhinos,field,Chitwan Rhinos,win,,5.0,Sohail Tanvir
+1462641,2024-12-02,1,Karnali Yaks,Janakpur Bolts,Karnali Yaks,bat,Janakpur Bolts,win,,8.0,AK Sah
+1462642,2024-12-03,1,Sudur Paschim Royals,Biratnagar Kings,Biratnagar Kings,field,Sudur Paschim Royals,win,90.0,,DS Airee
+1462643,2024-12-03,1,Chitwan Rhinos,Pokhara Avengers,Pokhara Avengers,field,Chitwan Rhinos,win,87.0,,R Dhakal
+1462644,2024-12-04,1,Karnali Yaks,Kathmandu Gorkhas,Kathmandu Gorkhas,field,Kathmandu Gorkhas,win,,3.0,S Maharjan
+1462645,2024-12-04,1,Lumbini Lions,Biratnagar Kings,Biratnagar Kings,field,Biratnagar Kings,win,,2.0,Lokesh Bam
+1462646,2024-12-05,1,Pokhara Avengers,Janakpur Bolts,Janakpur Bolts,field,Janakpur Bolts,win,,7.0,JDS Neesham
+1462647,2024-12-05,1,Sudur Paschim Royals,Kathmandu Gorkhas,Kathmandu Gorkhas,field,Sudur Paschim Royals,win,73.0,,N Saud
+1462648,2024-12-06,1,Chitwan Rhinos,Karnali Yaks,Karnali Yaks,field,Karnali Yaks,win,,6.0,BP Sharma
+1462649,2024-12-06,1,Lumbini Lions,Pokhara Avengers,Lumbini Lions,bat,Pokhara Avengers,win,,10.0,AGS Gous
+1462651,2024-12-07,1,Karnali Yaks,Biratnagar Kings,Biratnagar Kings,field,Karnali Yaks,win,7.0,,WG Bosisto
+1462650,2024-12-07,1,Sudur Paschim Royals,Lumbini Lions,Lumbini Lions,field,Sudur Paschim Royals,win,45.0,,SA Zaib
+1462652,2024-12-08,1,Janakpur Bolts,Lumbini Lions,Lumbini Lions,field,Janakpur Bolts,win,1.0,,H Thaker
+1462653,2024-12-08,1,Chitwan Rhinos,Sudur Paschim Royals,Chitwan Rhinos,bat,Chitwan Rhinos,win,33.0,,Hassan Eisakhil
+1462654,2024-12-10,1,Lumbini Lions,Chitwan Rhinos,Chitwan Rhinos,field,Lumbini Lions,win,33.0,,RK Paudel
+1462655,2024-12-10,1,Pokhara Avengers,Karnali Yaks,Pokhara Avengers,bat,Karnali Yaks,win,,7.0,WG Bosisto
+1462656,2024-12-11,1,Sudur Paschim Royals,Janakpur Bolts,Janakpur Bolts,field,Sudur Paschim Royals,win,72.0,,I Pandey
+1462657,2024-12-11,1,Kathmandu Gorkhas,Lumbini Lions,Kathmandu Gorkhas,bat,Kathmandu Gorkhas,win,18.0,,Karan KC
+1462658,2024-12-12,1,Biratnagar Kings,Pokhara Avengers,Biratnagar Kings,bat,Pokhara Avengers,tie,,,RA Reifer
+1462659,2024-12-12,1,Kathmandu Gorkhas,Janakpur Bolts,Kathmandu Gorkhas,bat,Janakpur Bolts,win,,5.0,LN Rajbanshi
+1462660,2024-12-13,1,Karnali Yaks,Lumbini Lions,Lumbini Lions,field,Karnali Yaks,win,5.0,,WG Bosisto
+1462661,2024-12-13,1,Biratnagar Kings,Chitwan Rhinos,Biratnagar Kings,bat,Biratnagar Kings,win,51.0,,Basir Ahamad
+1462663,2024-12-14,1,Chitwan Rhinos,Janakpur Bolts,Chitwan Rhinos,bat,Chitwan Rhinos,win,32.0,,Kushal Malla
+1462662,2024-12-14,1,Pokhara Avengers,Kathmandu Gorkhas,Kathmandu Gorkhas,field,Kathmandu Gorkhas,win,,6.0,SS Eskinazi
+1462664,2024-12-15,1,Biratnagar Kings,Kathmandu Gorkhas,Kathmandu Gorkhas,field,Kathmandu Gorkhas,win,,1.0,D Kandel
+1462665,2024-12-15,1,Sudur Paschim Royals,Pokhara Avengers,Pokhara Avengers,field,Sudur Paschim Royals,win,5.0,,SC Kuggeleijn
+1462666,2024-12-16,1,Karnali Yaks,Sudur Paschim Royals,Sudur Paschim Royals,field,Sudur Paschim Royals,win,,6.0,DS Airee
+1462667,2024-12-18,1,Karnali Yaks,Chitwan Rhinos,Chitwan Rhinos,field,Karnali Yaks,win,21.0,,CAK Walton
+1462668,2024-12-18,1,Janakpur Bolts,Sudur Paschim Royals,Janakpur Bolts,bat,Sudur Paschim Royals,win,,8.0,B Bhandari
+1462669,2024-12-19,1,Karnali Yaks,Janakpur Bolts,Janakpur Bolts,field,Janakpur Bolts,win,,2.0,JDS Neesham
+1462670,2024-12-21,1,Sudur Paschim Royals,Janakpur Bolts,Sudur Paschim Royals,bat,Janakpur Bolts,win,,5.0,BKEL Milantha
+1510977,2025-11-17,2,Janakpur Bolts,Kathmandu Gorkhas,Kathmandu Gorkhas,field,Kathmandu Gorkhas,win,,5.0,Milind Kumar
+1510978,2025-11-18,2,Karnali Yaks,Chitwan Rhinos,Chitwan Rhinos,field,Chitwan Rhinos,win,,4.0,RS Bopara
+1510979,2025-11-18,2,Biratnagar Kings,Pokhara Avengers,Pokhara Avengers,field,Biratnagar Kings,win,53.0,,Lokesh Bam
+1510980,2025-11-19,2,Sudur Paschim Royals,Kathmandu Gorkhas,Kathmandu Gorkhas,field,Sudur Paschim Royals,win,29.0,,Harmeet Singh
+1510981,2025-11-20,2,Chitwan Rhinos,Lumbini Lions,Lumbini Lions,field,Lumbini Lions,win,,6.0,R Trumpelmann
+1510982,2025-11-21,2,Sudur Paschim Royals,Pokhara Avengers,Pokhara Avengers,field,Sudur Paschim Royals,win,18.0,,J Brown
+1510983,2025-11-22,2,Lumbini Lions,Karnali Yaks,Karnali Yaks,field,Karnali Yaks,win,,9.0,MRJ Watt
+1510984,2025-11-22,2,Kathmandu Gorkhas,Biratnagar Kings,Biratnagar Kings,field,Biratnagar Kings,win,,5.0,M de Lange
+1510985,2025-11-24,2,Biratnagar Kings,Janakpur Bolts,Janakpur Bolts,field,Biratnagar Kings,win,9.0,,S Lamichhane
+1510986,2025-11-24,2,Sudur Paschim Royals,Karnali Yaks,Karnali Yaks,field,Sudur Paschim Royals,win,45.0,,DS Airee
+1510987,2025-11-25,2,Kathmandu Gorkhas,Lumbini Lions,Lumbini Lions,field,Kathmandu Gorkhas,win,22.0,,Karan KC
+1510988,2025-11-26,2,Chitwan Rhinos,Biratnagar Kings,Biratnagar Kings,field,Chitwan Rhinos,win,48.0,,R Kumar
+1510989,2025-11-27,2,Lumbini Lions,Sudur Paschim Royals,Sudur Paschim Royals,field,Sudur Paschim Royals,win,,7.0,B Bhandari
+1510990,2025-11-27,2,Pokhara Avengers,Janakpur Bolts,Pokhara Avengers,bat,Pokhara Avengers,win,25.0,,SL Verma
+1510992,2025-11-28,2,Karnali Yaks,Biratnagar Kings,Karnali Yaks,bat,Biratnagar Kings,win,,3.0,Basir Ahamad
+1510991,2025-11-28,2,Kathmandu Gorkhas,Chitwan Rhinos,Chitwan Rhinos,field,Kathmandu Gorkhas,win,53.0,,JA Simpson
+1510993,2025-11-29,2,Pokhara Avengers,Lumbini Lions,Lumbini Lions,field,Lumbini Lions,win,,3.0,RK Paudel
+1510994,2025-11-29,2,Janakpur Bolts,Sudur Paschim Royals,Janakpur Bolts,bat,Sudur Paschim Royals,win,,6.0,I Pandey
+1510995,2025-11-30,2,Karnali Yaks,Kathmandu Gorkhas,Karnali Yaks,bat,Kathmandu Gorkhas,win,,5.0,MG Erasmus
+1510996,2025-12-02,2,Chitwan Rhinos,Janakpur Bolts,Chitwan Rhinos,bat,Janakpur Bolts,win,,6.0,AK Sah
+1510997,2025-12-02,2,Pokhara Avengers,Karnali Yaks,Karnali Yaks,field,Pokhara Avengers,win,34.0,,AM Rossington
+1510998,2025-12-03,2,Biratnagar Kings,Lumbini Lions,Lumbini Lions,field,Lumbini Lions,win,,5.0,S Malla
+1510999,2025-12-04,2,Kathmandu Gorkhas,Pokhara Avengers,Pokhara Avengers,field,Kathmandu Gorkhas,win,13.0,,B Sharki
+1511000,2025-12-04,2,Sudur Paschim Royals,Chitwan Rhinos,Chitwan Rhinos,field,Sudur Paschim Royals,win,49.0,,CA Lynn
+1511001,2025-12-05,2,Janakpur Bolts,Lumbini Lions,Janakpur Bolts,bat,Lumbini Lions,win,,4.0,RK Paudel
+1511003,2025-12-06,2,Chitwan Rhinos,Pokhara Avengers,Chitwan Rhinos,bat,Pokhara Avengers,win,,8.0,AM Rossington
+1511002,2025-12-06,2,Sudur Paschim Royals,Biratnagar Kings,Biratnagar Kings,field,Biratnagar Kings,win,,6.0,F du Plessis
+1511004,2025-12-07,2,Karnali Yaks,Janakpur Bolts,Janakpur Bolts,field,Karnali Yaks,win,3.0,,WG Bosisto
+1511005,2025-12-09,2,Sudur Paschim Royals,Biratnagar Kings,Biratnagar Kings,field,Sudur Paschim Royals,win,77.0,,B Bhandari
+1511006,2025-12-10,2,Kathmandu Gorkhas,Lumbini Lions,Kathmandu Gorkhas,bat,Lumbini Lions,win,,4.0,S Malla
+1511007,2025-12-11,2,Lumbini Lions,Biratnagar Kings,Biratnagar Kings,field,Lumbini Lions,win,40.0,,TR Bhandari
+1511008,2025-12-13,2,Sudur Paschim Royals,Lumbini Lions,Sudur Paschim Royals,bat,Lumbini Lions,win,,6.0,R Trumpelmann
+1558582,2026-10-26,3,Sudur Paschim Royals,Lumbini Lions,Lumbini Lions,field,Lumbini Lions,win,,7.0,S Malla
+1558583,2026-10-27,3,Chitwan Rhinos,Biratnagar Kings,Biratnagar Kings,field,Chitwan Rhinos,win,8.0,,KS Airee
+1558584,2026-10-27,3,Karnali Yaks,Janakpur Bolts,Janakpur Bolts,field,Karnali Yaks,win,19.0,,UBS Thakuri
+1558585,2026-10-28,3,Pokhara Avengers,Sudur Paschim Royals,Sudur Paschim Royals,field,Sudur Paschim Royals,win,,6.0,DS Airee
+1558586,2026-10-29,3,Kathmandu Gorkhas,Janakpur Bolts,Kathmandu Gorkhas,bat,Janakpur Bolts,win,,8.0,Rahul Yadav
+1558587,2026-10-29,3,Biratnagar Kings,Karnali Yaks,Karnali Yaks,field,Karnali Yaks,win,,4.0,Sompal Kami
+1558589,2026-10-31,3,Biratnagar Kings,Sudur Paschim Royals,Sudur Paschim Royals,field,Biratnagar Kings,win,35.0,,
+1558590,2026-11-01,3,Janakpur Bolts,Pokhara Avengers,Pokhara Avengers,field,Janakpur Bolts,win,9.0,,TR Das
+1558591,2026-11-02,3,Karnali Yaks,Kathmandu Gorkhas,Kathmandu Gorkhas,field,Kathmandu Gorkhas,win,,4.0,Karan KC
+1558592,2026-11-02,3,Chitwan Rhinos,Sudur Paschim Royals,Sudur Paschim Royals,field,Sudur Paschim Royals,win,,5.0,BJ McMullen
+1558593,2026-11-03,3,Biratnagar Kings,Janakpur Bolts,Janakpur Bolts,field,Biratnagar Kings,win,2.0,,AD Russell
+1558594,2026-11-03,3,Pokhara Avengers,Lumbini Lions,Lumbini Lions,field,Lumbini Lions,win,,8.0,R Trumpelmann
+1558595,2026-11-05,3,Lumbini Lions,Janakpur Bolts,Janakpur Bolts,field,Lumbini Lions,win,16.0,,RK Paudel
+1558596,2026-11-05,3,Biratnagar Kings,Kathmandu Gorkhas,Kathmandu Gorkhas,field,Kathmandu Gorkhas,win,,9.0,Santosh Yadav
+1558597,2026-11-06,3,Sudur Paschim Royals,Karnali Yaks,Karnali Yaks,field,Sudur Paschim Royals,win,39.0,,DA Miller
+1558598,2026-11-06,3,Chitwan Rhinos,Pokhara Avengers,Pokhara Avengers,field,Chitwan Rhinos,win,30.0,,R Dhakal
+1558600,2026-11-09,3,Pokhara Avengers,Karnali Yaks,Pokhara Avengers,bat,Pokhara Avengers,win,63.0,,YS Samra
+1558601,2026-11-09,3,Kathmandu Gorkhas,Chitwan Rhinos,Chitwan Rhinos,field,Kathmandu Gorkhas,win,10.0,,Rashid Khan
+1558602,2026-11-10,3,Sudur Paschim Royals,Janakpur Bolts,Sudur Paschim Royals,bat,Sudur Paschim Royals,win,27.0,,SC Kuggeleijn
+1558603,2026-11-12,3,Pokhara Avengers,Biratnagar Kings,Pokhara Avengers,bat,Biratnagar Kings,win,,4.0,S Lamichhane
+1558604,2026-11-12,3,Karnali Yaks,Lumbini Lions,Karnali Yaks,bat,Lumbini Lions,win,,4.0,DJM Short
+1558605,2026-11-13,3,Sudur Paschim Royals,Kathmandu Gorkhas,Kathmandu Gorkhas,field,Sudur Paschim Royals,win,7.0,,DS Airee
+1558606,2026-11-13,3,Janakpur Bolts,Chitwan Rhinos,Janakpur Bolts,bat,Chitwan Rhinos,win,,4.0,DJ Malan
+1558607,2026-11-14,3,Biratnagar Kings,Lumbini Lions,Lumbini Lions,field,Lumbini Lions,win,,4.0,S Jora
+1558608,2026-11-15,3,Karnali Yaks,Chitwan Rhinos,Karnali Yaks,bat,Karnali Yaks,win,24.0,,Hussain Talat
+1558609,2026-11-15,3,Pokhara Avengers,Kathmandu Gorkhas,Kathmandu Gorkhas,field,Pokhara Avengers,win,55.0,,K Bhurtel
+1558610,2026-11-17,3,Sudur Paschim Royals,Lumbini Lions,Lumbini Lions,field,Lumbini Lions,win,,6.0,N Dickwella
+1558611,2026-11-18,3,Chitwan Rhinos,Kathmandu Gorkhas,Chitwan Rhinos,bat,Chitwan Rhinos,win,61.0,,K Mishara
+1558612,2026-11-19,3,Chitwan Rhinos,Sudur Paschim Royals,Chitwan Rhinos,bat,Sudur Paschim Royals,win,,3.0,KTH Ratnayake
+1558613,2026-11-21,3,Lumbini Lions,Sudur Paschim Royals,Sudur Paschim Royals,field,Sudur Paschim Royals,win,,10.0,HG Munsey

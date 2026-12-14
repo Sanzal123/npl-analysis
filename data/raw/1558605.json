@@ -1,0 +1,3372 @@
+{
+  "meta": {
+    "data_version": "1.3.0",
+    "created": "2026-11-15",
+    "revision": 1
+  },
+  "info": {
+    "balls_per_over": 6,
+    "city": "Kirtipur",
+    "dates": [
+      "2026-11-13"
+    ],
+    "event": {
+      "name": "Nepal Premier League",
+      "match_number": 24
+    },
+    "gender": "male",
+    "match_type": "T20",
+    "officials": {
+      "match_referees": [
+        "Mohammed Shafique"
+      ],
+      "reserve_umpires": [
+        "DN Subedi"
+      ],
+      "tv_umpires": [
+        "Masudur Rahman"
+      ],
+      "umpires": [
+        "RMPJ Rambukwella",
+        "RC Pandey"
+      ]
+    },
+    "outcome": {
+      "winner": "Sudur Paschim Royals",
+      "by": {
+        "runs": 7
+      }
+    },
+    "overs": 20,
+    "player_of_match": [
+      "DS Airee"
+    ],
+    "players": {
+      "Sudur Paschim Royals": [
+        "SC Kuggeleijn",
+        "B Bhandari",
+        "BJ McMullen",
+        "I Pandey",
+        "DS Airee",
+        "Aarif Sheikh",
+        "KTH Ratnayake",
+        "FA Allen",
+        "A Kharel",
+        "H Dhami",
+        "D Bohara"
+      ],
+      "Kathmandu Gorkhas": [
+        "SD Heazlett",
+        "B Sharki",
+        "Mohammad Aadil Alam",
+        "Santosh Yadav",
+        "SSD Arachchige",
+        "Rashid Khan",
+        "MADI Hemantha",
+        "Karan KC",
+        "Jahandad Khan",
+        "S Patel",
+        "Ganesh Gautam"
+      ]
+    },
+    "registry": {
+      "people": {
+        "A Kharel": "08b15b9e",
+        "Aarif Sheikh": "cd4d7695",
+        "B Bhandari": "82342b13",
+        "B Sharki": "fbdc8309",
+        "BJ McMullen": "436c763a",
+        "D Bohara": "7e46794e",
+        "DN Subedi": "fb0a571f",
+        "DS Airee": "1747ea18",
+        "FA Allen": "b52ffbbd",
+        "Ganesh Gautam": "55dff250",
+        "H Dhami": "bb20441f",
+        "I Pandey": "ed547c49",
+        "Jahandad Khan": "22d73540",
+        "KTH Ratnayake": "4eb02f2e",
+        "Karan KC": "f53b3e1d",
+        "MADI Hemantha": "58431ca0",
+        "Masudur Rahman": "9581ac6b",
+        "Mohammad Aadil Alam": "70ced7f2",
+        "Mohammed Shafique": "a9ca87b8",
+        "RC Pandey": "1b807976",
+        "RMPJ Rambukwella": "13fa6ffc",
+        "Rashid Khan": "69cccff3",
+        "S Patel": "0b74c729",
+        "SC Kuggeleijn": "fef92afc",
+        "SD Heazlett": "e00a9155",
+        "SSD Arachchige": "c05f9d20",
+        "Santosh Yadav": "ef342bdb"
+      },
+      "venues": {
+        "Tribhuvan University International Cricket Ground, Kirtipur": "6056f871"
+      }
+    },
+    "season": "2026/27",
+    "team_type": "club",
+    "teams": [
+      "Sudur Paschim Royals",
+      "Kathmandu Gorkhas"
+    ],
+    "toss": {
+      "decision": "field",
+      "winner": "Kathmandu Gorkhas"
+    },
+    "venue": "Tribhuvan University International Cricket Ground, Kirtipur"
+  },
+  "innings": [
+    {
+      "team": "Sudur Paschim Royals",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "SC Kuggeleijn",
+              "bowler": "Jahandad Khan",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "B Bhandari",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.1",
+              "batter": "SC Kuggeleijn",
+              "bowler": "Jahandad Khan",
+              "non_striker": "B Bhandari",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "SC Kuggeleijn",
+              "bowler": "Jahandad Khan",
+              "non_striker": "B Bhandari",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "SC Kuggeleijn",
+              "bowler": "Jahandad Khan",
+              "non_striker": "B Bhandari",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "SC Kuggeleijn",
+              "bowler": "Jahandad Khan",
+              "non_striker": "B Bhandari",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "SC Kuggeleijn",
+                  "fielders": [
+                    {
+                      "name": "B Sharki"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "BJ McMullen",
+              "bowler": "Jahandad Khan",
+              "non_striker": "B Bhandari",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "BJ McMullen",
+              "bowler": "Jahandad Khan",
+              "non_striker": "B Bhandari",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "B Bhandari",
+              "bowler": "Santosh Yadav",
+              "non_striker": "BJ McMullen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "BJ McMullen",
+              "bowler": "Santosh Yadav",
+              "non_striker": "B Bhandari",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "BJ McMullen",
+              "bowler": "Santosh Yadav",
+              "non_striker": "B Bhandari",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "BJ McMullen",
+                  "fielders": [
+                    {
+                      "name": "Rashid Khan"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "I Pandey",
+              "bowler": "Santosh Yadav",
+              "non_striker": "B Bhandari",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "I Pandey",
+              "bowler": "Santosh Yadav",
+              "non_striker": "B Bhandari",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "I Pandey",
+                  "kind": "bowled"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "DS Airee",
+              "bowler": "Santosh Yadav",
+              "non_striker": "B Bhandari",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "B Bhandari",
+              "bowler": "Jahandad Khan",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "B Bhandari",
+              "bowler": "Jahandad Khan",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "B Bhandari",
+              "bowler": "Jahandad Khan",
+              "non_striker": "DS Airee",
+              "review": {
+                "by": "Sudur Paschim Royals",
+                "umpire": "RMPJ Rambukwella",
+                "batter": "B Bhandari",
+                "decision": "struck down"
+              },
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "B Bhandari",
+                  "kind": "lbw"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "Aarif Sheikh",
+              "bowler": "Jahandad Khan",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "Aarif Sheikh",
+              "bowler": "Jahandad Khan",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "Aarif Sheikh",
+              "bowler": "Jahandad Khan",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "DS Airee",
+              "bowler": "Santosh Yadav",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "DS Airee",
+              "bowler": "Santosh Yadav",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "DS Airee",
+              "bowler": "Santosh Yadav",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "DS Airee",
+              "bowler": "Santosh Yadav",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "DS Airee",
+              "bowler": "Santosh Yadav",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "DS Airee",
+              "bowler": "Santosh Yadav",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "DS Airee",
+              "bowler": "Santosh Yadav",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "Aarif Sheikh",
+              "bowler": "Karan KC",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "Aarif Sheikh",
+              "bowler": "Karan KC",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "Aarif Sheikh",
+              "bowler": "Karan KC",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "DS Airee",
+              "bowler": "Karan KC",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "DS Airee",
+              "bowler": "Karan KC",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "DS Airee",
+              "bowler": "Karan KC",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "Aarif Sheikh",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "Aarif Sheikh",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "DS Airee",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "Aarif Sheikh",
+              "review": {
+                "by": "Kathmandu Gorkhas",
+                "umpire": "RC Pandey",
+                "batter": "DS Airee",
+                "decision": "struck down"
+              },
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "DS Airee",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "DS Airee",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "DS Airee",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "Aarif Sheikh",
+              "bowler": "Karan KC",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "DS Airee",
+              "bowler": "Karan KC",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "Aarif Sheikh",
+              "bowler": "Karan KC",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "DS Airee",
+              "bowler": "Karan KC",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "Aarif Sheikh",
+              "bowler": "Karan KC",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "DS Airee",
+              "bowler": "Karan KC",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "Aarif Sheikh",
+              "bowler": "MADI Hemantha",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "DS Airee",
+              "bowler": "MADI Hemantha",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "DS Airee",
+              "bowler": "MADI Hemantha",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "Aarif Sheikh",
+              "bowler": "MADI Hemantha",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "Aarif Sheikh",
+              "bowler": "MADI Hemantha",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "DS Airee",
+              "bowler": "MADI Hemantha",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Aarif Sheikh",
+              "bowler": "Ganesh Gautam",
+              "extras": {
+                "byes": 1
+              },
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "DS Airee",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "DS Airee",
+              "bowler": "Ganesh Gautam",
+              "extras": {
+                "byes": 2
+              },
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 2,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "DS Airee",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "Aarif Sheikh",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "Aarif Sheikh",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "Aarif Sheikh",
+              "bowler": "MADI Hemantha",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "DS Airee",
+              "bowler": "MADI Hemantha",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "DS Airee",
+              "bowler": "MADI Hemantha",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "DS Airee",
+              "bowler": "MADI Hemantha",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "DS Airee",
+              "bowler": "MADI Hemantha",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "Aarif Sheikh",
+              "bowler": "MADI Hemantha",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "Aarif Sheikh",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "DS Airee",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "DS Airee",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "Aarif Sheikh",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "Aarif Sheikh",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "Aarif Sheikh",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "DS Airee",
+              "bowler": "MADI Hemantha",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "Aarif Sheikh",
+              "bowler": "MADI Hemantha",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "DS Airee",
+              "bowler": "MADI Hemantha",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "DS Airee",
+              "bowler": "MADI Hemantha",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "DS Airee",
+              "bowler": "MADI Hemantha",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "Aarif Sheikh",
+              "bowler": "MADI Hemantha",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "DS Airee",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "DS Airee",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "DS Airee",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "DS Airee",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "DS Airee",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "Aarif Sheikh",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Aarif Sheikh",
+                  "fielders": [
+                    {
+                      "name": "SSD Arachchige"
+                    },
+                    {
+                      "name": "S Patel"
+                    }
+                  ],
+                  "kind": "run out"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "KTH Ratnayake",
+              "bowler": "Ganesh Gautam",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "KTH Ratnayake",
+              "bowler": "Ganesh Gautam",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "KTH Ratnayake",
+              "bowler": "SSD Arachchige",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "KTH Ratnayake",
+              "bowler": "SSD Arachchige",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "DS Airee",
+              "bowler": "SSD Arachchige",
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "DS Airee",
+              "bowler": "SSD Arachchige",
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "KTH Ratnayake",
+              "bowler": "SSD Arachchige",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "KTH Ratnayake",
+              "bowler": "SSD Arachchige",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "DS Airee",
+              "bowler": "Santosh Yadav",
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "KTH Ratnayake",
+              "bowler": "Santosh Yadav",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "DS Airee",
+              "bowler": "Santosh Yadav",
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "DS Airee",
+              "bowler": "Santosh Yadav",
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "DS Airee",
+              "bowler": "Santosh Yadav",
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "KTH Ratnayake",
+              "bowler": "Santosh Yadav",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "KTH Ratnayake",
+              "bowler": "SSD Arachchige",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "KTH Ratnayake",
+              "bowler": "SSD Arachchige",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "DS Airee",
+              "bowler": "SSD Arachchige",
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "KTH Ratnayake",
+              "bowler": "SSD Arachchige",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "DS Airee",
+              "bowler": "SSD Arachchige",
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "DS Airee",
+              "bowler": "SSD Arachchige",
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "KTH Ratnayake",
+              "bowler": "Jahandad Khan",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "KTH Ratnayake",
+              "bowler": "Jahandad Khan",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "KTH Ratnayake",
+              "bowler": "Jahandad Khan",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "DS Airee",
+              "bowler": "Jahandad Khan",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "DS Airee",
+              "bowler": "Jahandad Khan",
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "KTH Ratnayake",
+              "bowler": "Jahandad Khan",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "KTH Ratnayake",
+              "bowler": "Jahandad Khan",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "DS Airee",
+              "bowler": "Karan KC",
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "KTH Ratnayake",
+              "bowler": "Karan KC",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "KTH Ratnayake",
+              "bowler": "Karan KC",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "KTH Ratnayake",
+              "bowler": "Karan KC",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "KTH Ratnayake",
+              "bowler": "Karan KC",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "DS Airee",
+              "bowler": "Karan KC",
+              "non_striker": "KTH Ratnayake",
+              "review": {
+                "by": "Sudur Paschim Royals",
+                "umpire": "RC Pandey",
+                "batter": "DS Airee",
+                "decision": "upheld"
+              },
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "DS Airee",
+              "bowler": "Karan KC",
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "KTH Ratnayake",
+              "bowler": "Jahandad Khan",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "KTH Ratnayake",
+              "bowler": "Jahandad Khan",
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "DS Airee",
+              "bowler": "Jahandad Khan",
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "DS Airee",
+              "bowler": "Jahandad Khan",
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "DS Airee",
+              "bowler": "Jahandad Khan",
+              "extras": {
+                "byes": 1
+              },
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "KTH Ratnayake",
+              "bowler": "Jahandad Khan",
+              "extras": {
+                "wides": 2
+              },
+              "non_striker": "DS Airee",
+              "runs": {
+                "batter": 0,
+                "extras": 2,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "DS Airee",
+              "bowler": "Jahandad Khan",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "DS Airee",
+              "bowler": "Jahandad Khan",
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "DS Airee",
+                  "fielders": [
+                    {
+                      "name": "B Sharki"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 19,
+          "deliveries": [
+            {
+              "actual_delivery": "19.1",
+              "batter": "KTH Ratnayake",
+              "bowler": "Karan KC",
+              "non_striker": "FA Allen",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "KTH Ratnayake",
+              "bowler": "Karan KC",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "FA Allen",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "KTH Ratnayake",
+              "bowler": "Karan KC",
+              "non_striker": "FA Allen",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.3",
+              "batter": "FA Allen",
+              "bowler": "Karan KC",
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "19.4",
+              "batter": "FA Allen",
+              "bowler": "Karan KC",
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "19.5",
+              "batter": "FA Allen",
+              "bowler": "Karan KC",
+              "extras": {
+                "byes": 1
+              },
+              "non_striker": "KTH Ratnayake",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.6",
+              "batter": "KTH Ratnayake",
+              "bowler": "Karan KC",
+              "non_striker": "FA Allen",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ]
+    },
+    {
+      "team": "Kathmandu Gorkhas",
+      "overs": [
+        {
+          "over": 0,
+          "deliveries": [
+            {
+              "actual_delivery": "0.1",
+              "batter": "SD Heazlett",
+              "bowler": "SC Kuggeleijn",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "B Sharki",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.1",
+              "batter": "SD Heazlett",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "B Sharki",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.2",
+              "batter": "SD Heazlett",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "B Sharki",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "0.3",
+              "batter": "SD Heazlett",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "B Sharki",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "0.4",
+              "batter": "B Sharki",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "SD Heazlett",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "B Sharki",
+                  "fielders": [
+                    {
+                      "name": "Aarif Sheikh"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "0.5",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "SD Heazlett",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "0.6",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "SD Heazlett",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 1,
+          "deliveries": [
+            {
+              "actual_delivery": "1.1",
+              "batter": "SD Heazlett",
+              "bowler": "H Dhami",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.2",
+              "batter": "SD Heazlett",
+              "bowler": "H Dhami",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "1.3",
+              "batter": "SD Heazlett",
+              "bowler": "H Dhami",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "1.4",
+              "batter": "SD Heazlett",
+              "bowler": "H Dhami",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "SD Heazlett",
+                  "fielders": [
+                    {
+                      "name": "FA Allen"
+                    }
+                  ],
+                  "kind": "run out"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "H Dhami",
+              "extras": {
+                "wides": 5
+              },
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 5,
+                "total": 5
+              }
+            },
+            {
+              "actual_delivery": "1.5",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "H Dhami",
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "1.6",
+              "batter": "Santosh Yadav",
+              "bowler": "H Dhami",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 2,
+          "deliveries": [
+            {
+              "actual_delivery": "2.1",
+              "batter": "Santosh Yadav",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.2",
+              "batter": "Santosh Yadav",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "2.3",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.4",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.5",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "2.6",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 3,
+          "deliveries": [
+            {
+              "actual_delivery": "3.1",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "H Dhami",
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.2",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "H Dhami",
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.3",
+              "batter": "Santosh Yadav",
+              "bowler": "H Dhami",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.4",
+              "batter": "Santosh Yadav",
+              "bowler": "H Dhami",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "3.5",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "H Dhami",
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "3.6",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "H Dhami",
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 4,
+          "deliveries": [
+            {
+              "actual_delivery": "4.1",
+              "batter": "Santosh Yadav",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.2",
+              "batter": "Santosh Yadav",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.3",
+              "batter": "Santosh Yadav",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.4",
+              "batter": "Santosh Yadav",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "4.5",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "4.6",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 5,
+          "deliveries": [
+            {
+              "actual_delivery": "5.1",
+              "batter": "Santosh Yadav",
+              "bowler": "KTH Ratnayake",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "5.2",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "KTH Ratnayake",
+              "extras": {
+                "byes": 4
+              },
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 4,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "5.3",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "5.4",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.5",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "5.6",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 6,
+          "deliveries": [
+            {
+              "actual_delivery": "6.1",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "A Kharel",
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.2",
+              "batter": "Santosh Yadav",
+              "bowler": "A Kharel",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.3",
+              "batter": "Santosh Yadav",
+              "bowler": "A Kharel",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.4",
+              "batter": "Santosh Yadav",
+              "bowler": "A Kharel",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "6.5",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "A Kharel",
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "6.6",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "A Kharel",
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 7,
+          "deliveries": [
+            {
+              "actual_delivery": "7.1",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "KTH Ratnayake",
+              "extras": {
+                "legbyes": 1
+              },
+              "non_striker": "Santosh Yadav",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "7.2",
+              "batter": "Santosh Yadav",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.3",
+              "batter": "Santosh Yadav",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.4",
+              "batter": "Santosh Yadav",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "7.5",
+              "batter": "Santosh Yadav",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "7.6",
+              "batter": "Santosh Yadav",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 8,
+          "deliveries": [
+            {
+              "actual_delivery": "8.1",
+              "batter": "Santosh Yadav",
+              "bowler": "A Kharel",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Santosh Yadav",
+                  "fielders": [
+                    {
+                      "name": "SC Kuggeleijn"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "SSD Arachchige",
+              "bowler": "A Kharel",
+              "extras": {
+                "wides": 3
+              },
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 3,
+                "total": 3
+              }
+            },
+            {
+              "actual_delivery": "8.2",
+              "batter": "SSD Arachchige",
+              "bowler": "A Kharel",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.3",
+              "batter": "SSD Arachchige",
+              "bowler": "A Kharel",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "SSD Arachchige",
+                  "fielders": [
+                    {
+                      "name": "B Bhandari"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "8.4",
+              "batter": "Rashid Khan",
+              "bowler": "A Kharel",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "8.5",
+              "batter": "Rashid Khan",
+              "bowler": "A Kharel",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "8.6",
+              "batter": "Rashid Khan",
+              "bowler": "A Kharel",
+              "non_striker": "Mohammad Aadil Alam",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 9,
+          "deliveries": [
+            {
+              "actual_delivery": "9.1",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "FA Allen",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.2",
+              "batter": "Mohammad Aadil Alam",
+              "bowler": "FA Allen",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Mohammad Aadil Alam",
+                  "fielders": [
+                    {
+                      "name": "A Kharel"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "9.3",
+              "batter": "MADI Hemantha",
+              "bowler": "FA Allen",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.4",
+              "batter": "Rashid Khan",
+              "bowler": "FA Allen",
+              "non_striker": "MADI Hemantha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "9.5",
+              "batter": "MADI Hemantha",
+              "bowler": "FA Allen",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "9.6",
+              "batter": "MADI Hemantha",
+              "bowler": "FA Allen",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            }
+          ]
+        },
+        {
+          "over": 10,
+          "deliveries": [
+            {
+              "actual_delivery": "10.1",
+              "batter": "Rashid Khan",
+              "bowler": "A Kharel",
+              "non_striker": "MADI Hemantha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.2",
+              "batter": "MADI Hemantha",
+              "bowler": "A Kharel",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.3",
+              "batter": "MADI Hemantha",
+              "bowler": "A Kharel",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.4",
+              "batter": "MADI Hemantha",
+              "bowler": "A Kharel",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "10.5",
+              "batter": "Rashid Khan",
+              "bowler": "A Kharel",
+              "non_striker": "MADI Hemantha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "10.6",
+              "batter": "Rashid Khan",
+              "bowler": "A Kharel",
+              "non_striker": "MADI Hemantha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 11,
+          "deliveries": [
+            {
+              "actual_delivery": "11.1",
+              "batter": "Rashid Khan",
+              "bowler": "FA Allen",
+              "non_striker": "MADI Hemantha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.2",
+              "batter": "Rashid Khan",
+              "bowler": "FA Allen",
+              "non_striker": "MADI Hemantha",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "11.3",
+              "batter": "Rashid Khan",
+              "bowler": "FA Allen",
+              "non_striker": "MADI Hemantha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "11.4",
+              "batter": "MADI Hemantha",
+              "bowler": "FA Allen",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "11.5",
+              "batter": "MADI Hemantha",
+              "bowler": "FA Allen",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "11.6",
+              "batter": "MADI Hemantha",
+              "bowler": "FA Allen",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 12,
+          "deliveries": [
+            {
+              "actual_delivery": "12.1",
+              "batter": "Rashid Khan",
+              "bowler": "A Kharel",
+              "non_striker": "MADI Hemantha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.2",
+              "batter": "MADI Hemantha",
+              "bowler": "A Kharel",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "12.3",
+              "batter": "MADI Hemantha",
+              "bowler": "A Kharel",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "12.4",
+              "batter": "MADI Hemantha",
+              "bowler": "A Kharel",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.5",
+              "batter": "Rashid Khan",
+              "bowler": "A Kharel",
+              "non_striker": "MADI Hemantha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "12.6",
+              "batter": "MADI Hemantha",
+              "bowler": "A Kharel",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 13,
+          "deliveries": [
+            {
+              "actual_delivery": "13.1",
+              "batter": "Rashid Khan",
+              "bowler": "FA Allen",
+              "non_striker": "MADI Hemantha",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "13.2",
+              "batter": "MADI Hemantha",
+              "bowler": "FA Allen",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 6,
+                "extras": 0,
+                "total": 6
+              }
+            },
+            {
+              "actual_delivery": "13.3",
+              "batter": "MADI Hemantha",
+              "bowler": "FA Allen",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "13.4",
+              "batter": "MADI Hemantha",
+              "bowler": "FA Allen",
+              "extras": {
+                "legbyes": 2
+              },
+              "non_striker": "Rashid Khan",
+              "review": {
+                "by": "Sudur Paschim Royals",
+                "umpire": "RC Pandey",
+                "batter": "MADI Hemantha",
+                "decision": "struck down",
+                "umpires_call": true
+              },
+              "runs": {
+                "batter": 0,
+                "extras": 2,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "13.5",
+              "batter": "MADI Hemantha",
+              "bowler": "FA Allen",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "13.6",
+              "batter": "MADI Hemantha",
+              "bowler": "FA Allen",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 14,
+          "deliveries": [
+            {
+              "actual_delivery": "14.1",
+              "batter": "Rashid Khan",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "MADI Hemantha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.2",
+              "batter": "Rashid Khan",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "MADI Hemantha",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "MADI Hemantha",
+                  "fielders": [
+                    {
+                      "name": "B Bhandari"
+                    },
+                    {
+                      "name": "FA Allen"
+                    }
+                  ],
+                  "kind": "run out"
+                }
+              ]
+            },
+            {
+              "actual_delivery": "14.3",
+              "batter": "Karan KC",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.4",
+              "batter": "Rashid Khan",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Karan KC",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "Rashid Khan",
+              "bowler": "KTH Ratnayake",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Karan KC",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.5",
+              "batter": "Rashid Khan",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Karan KC",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "14.6",
+              "batter": "Karan KC",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            }
+          ]
+        },
+        {
+          "over": 15,
+          "deliveries": [
+            {
+              "actual_delivery": "15.1",
+              "batter": "Rashid Khan",
+              "bowler": "FA Allen",
+              "non_striker": "Karan KC",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "15.2",
+              "batter": "Rashid Khan",
+              "bowler": "FA Allen",
+              "non_striker": "Karan KC",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "15.3",
+              "batter": "Rashid Khan",
+              "bowler": "FA Allen",
+              "non_striker": "Karan KC",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.4",
+              "batter": "Karan KC",
+              "bowler": "FA Allen",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.5",
+              "batter": "Rashid Khan",
+              "bowler": "FA Allen",
+              "non_striker": "Karan KC",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "15.6",
+              "batter": "Karan KC",
+              "bowler": "FA Allen",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 16,
+          "deliveries": [
+            {
+              "actual_delivery": "16.1",
+              "batter": "Karan KC",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "16.2",
+              "batter": "Karan KC",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.3",
+              "batter": "Rashid Khan",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Karan KC",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "16.4",
+              "batter": "Rashid Khan",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Karan KC",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "16.5",
+              "batter": "Rashid Khan",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Karan KC",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "16.6",
+              "batter": "Karan KC",
+              "bowler": "KTH Ratnayake",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 17,
+          "deliveries": [
+            {
+              "actual_delivery": "17.1",
+              "batter": "Karan KC",
+              "bowler": "H Dhami",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.2",
+              "batter": "Karan KC",
+              "bowler": "H Dhami",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.3",
+              "batter": "Karan KC",
+              "bowler": "H Dhami",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "17.4",
+              "batter": "Karan KC",
+              "bowler": "H Dhami",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.5",
+              "batter": "Rashid Khan",
+              "bowler": "H Dhami",
+              "non_striker": "Karan KC",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "17.6",
+              "batter": "Karan KC",
+              "bowler": "H Dhami",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              },
+              "wickets": [
+                {
+                  "player_out": "Karan KC",
+                  "fielders": [
+                    {
+                      "name": "Aarif Sheikh"
+                    }
+                  ],
+                  "kind": "caught"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "over": 18,
+          "deliveries": [
+            {
+              "actual_delivery": "18.1",
+              "batter": "Rashid Khan",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "Jahandad Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "18.2",
+              "batter": "Rashid Khan",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "Jahandad Khan",
+              "runs": {
+                "batter": 4,
+                "extras": 0,
+                "total": 4
+              }
+            },
+            {
+              "actual_delivery": "18.3",
+              "batter": "Rashid Khan",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "Jahandad Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "18.4",
+              "batter": "Jahandad Khan",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "18.5",
+              "batter": "Jahandad Khan",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "18.6",
+              "batter": "Jahandad Khan",
+              "bowler": "SC Kuggeleijn",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        },
+        {
+          "over": 19,
+          "deliveries": [
+            {
+              "actual_delivery": "19.1",
+              "batter": "Jahandad Khan",
+              "bowler": "H Dhami",
+              "extras": {
+                "noballs": 1
+              },
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.1",
+              "batter": "Jahandad Khan",
+              "bowler": "H Dhami",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.2",
+              "batter": "Rashid Khan",
+              "bowler": "H Dhami",
+              "non_striker": "Jahandad Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.3",
+              "batter": "Jahandad Khan",
+              "bowler": "H Dhami",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 2,
+                "extras": 0,
+                "total": 2
+              }
+            },
+            {
+              "actual_delivery": "19.4",
+              "batter": "Jahandad Khan",
+              "bowler": "H Dhami",
+              "non_striker": "Rashid Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.5",
+              "batter": "Rashid Khan",
+              "bowler": "H Dhami",
+              "extras": {
+                "wides": 1
+              },
+              "non_striker": "Jahandad Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 1,
+                "total": 1
+              }
+            },
+            {
+              "actual_delivery": "19.5",
+              "batter": "Rashid Khan",
+              "bowler": "H Dhami",
+              "non_striker": "Jahandad Khan",
+              "runs": {
+                "batter": 0,
+                "extras": 0,
+                "total": 0
+              }
+            },
+            {
+              "actual_delivery": "19.6",
+              "batter": "Rashid Khan",
+              "bowler": "H Dhami",
+              "non_striker": "Jahandad Khan",
+              "runs": {
+                "batter": 1,
+                "extras": 0,
+                "total": 1
+              }
+            }
+          ]
+        }
+      ],
+      "powerplays": [
+        {
+          "from": 0.1,
+          "to": 5.6,
+          "type": "mandatory"
+        }
+      ],
+      "target": {
+        "overs": 20,
+        "runs": 126
+      }
+    }
+  ]
+}
