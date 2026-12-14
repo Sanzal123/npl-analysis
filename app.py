@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
@@ -23,7 +25,29 @@ def load():
 
 all_matches, all_balls = load()
 
-st.title("Nepal Premier League: Seasons 1-3")
+st.markdown("""
+<style>
+.stApp { background: #f5f7fc; color: #14213d; }
+[data-testid="stSidebar"] { background: #003893; }
+[data-testid="stSidebar"] label p, [data-testid="stSidebar"] [data-testid="stSliderThumbValue"] { color: #ffffff; }
+h1, h2, h3 { color: #003893; }
+h1 { border-bottom: 5px solid #dc143c; padding-bottom: .4rem; }
+[data-testid="stMetric"] { background: #ffffff; border-top: 4px solid #dc143c;
+  border-radius: 8px; padding: .8rem 1rem; }
+button[data-baseweb="tab"][aria-selected="true"] p { color: #dc143c; font-weight: 700; }
+</style>
+""", unsafe_allow_html=True)
+
+
+def logo(name):
+    path = Path("assets") / f"{name}.png"
+    return str(path) if path.exists() else None
+
+
+left, right = st.columns([1, 6], vertical_alignment="center")
+if logo("npl"):
+    left.image(logo("npl"), width=120)
+right.title("Nepal Premier League: Seasons 1-3")
 season = st.sidebar.selectbox("Season", ["All", 1, 2, 3])
 min_balls = st.sidebar.slider("Minimum balls faced or bowled", 10, 200, 60, 10)
 
@@ -56,6 +80,13 @@ teams_tab, bat_tab, bowl_tab, over_tab = st.tabs(
     ["Teams", "Batting", "Bowling", "Over by over"])
 
 with teams_tab:
+    names = sorted(set(matches["team1"]) | set(matches["team2"]))
+    for start in range(0, len(names), 4):
+        for col, name in zip(st.columns(4), names[start:start + 4]):
+            with col.container(border=True):
+                if logo(name):
+                    st.image(logo(name), width=90)
+                st.markdown(f"**{name}**")
     played = pd.concat([matches["team1"], matches["team2"]]).value_counts()
     table = pd.DataFrame({"played": played})
     table["won"] = matches["winner"].value_counts()
