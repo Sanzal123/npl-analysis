@@ -31,6 +31,9 @@ for f in glob.glob("data/raw/*.json"):
             # Only keep states where the match is still undecided
             if needed > 0 and balls < 120 and wickets < 10:
                 rows.append({
+                    "match": f'{info["dates"][0]}: {" vs ".join(info["teams"])}',
+                    "chasing_team": chase["team"],
+                    "ball": balls,
                     "season": int(info["dates"][0][:4]) - 2023,
                     "runs_needed": needed,
                     "balls_left": 120 - balls,
@@ -54,3 +57,8 @@ print("Tested on season 3 (not used for training)")
 print("Accuracy:", round(accuracy_score(test["won"], prob > 0.5) * 100, 1), "%")
 print("Brier score (lower is better):", round(brier_score_loss(test["won"], prob), 3))
 print("Baseline Brier score:", round(brier_score_loss(test["won"], base), 3))
+
+# Save the season 3 predictions for the dashboard
+out = test[["match", "chasing_team", "ball"]].assign(win_probability=(prob * 100).round(1))
+out.to_csv("data/win_probability.csv", index=False)
+print("Saved data/win_probability.csv")
