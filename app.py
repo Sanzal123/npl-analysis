@@ -46,6 +46,11 @@ button[data-baseweb="tab"][aria-selected="true"] p { color: #dc143c; font-weight
 .block-container h1 { background: linear-gradient(90deg, #003893, #dc143c); color: #ffffff;
   border: 0; border-radius: 14px; padding: 1rem 1.4rem; }
 [data-testid="stMetric"] { box-shadow: 0 4px 14px rgba(0,56,147,.10); }
+@media (max-width: 640px) {
+  .block-container h1 { font-size: 1.4rem; padding: .7rem 1rem; }
+  .team-card { height: 180px; }
+  .team-card img { width: 100px; height: 100px; }
+}
 </style>
 """, unsafe_allow_html=True)
 
@@ -114,8 +119,22 @@ bowl["economy"] = (bowl["runs"] / bowl["balls"] * 6).round(2)
 bat["team"] = latest_team(balls, "batter", "batting_team")
 bowl["team"] = latest_team(balls, "bowler", "bowling_team")
 
-teams_tab, bat_tab, bowl_tab, over_tab, race_tab, insight_tab, compare_tab = st.tabs(
-    ["Teams", "Batting", "Bowling", "Over by over", "3D animation", "Insights", "Compare batters"])
+overview_tab, teams_tab, bat_tab, bowl_tab, compare_tab, insight_tab, over_tab, race_tab = st.tabs(
+    ["Overview", "Teams", "Batting", "Bowling", "Compare", "Insights", "Over by over", "3D animation"])
+
+with overview_tab:
+    st.subheader("Key findings")
+    wins = matches["winner"].value_counts()
+    top_bat = bat["runs"].idxmax()
+    top_bowl = bowl["wickets"].idxmax()
+    fielded = (decided["toss_decision"] == "field").mean() * 100
+    st.markdown(f"""
+- **Most wins:** {", ".join(wins[wins == wins.max()].index)} ({wins.max()})
+- **Top run scorer:** {top_bat}, {bat.loc[top_bat, "runs"]} runs
+- **Top wicket taker:** {top_bowl}, {bowl.loc[top_bowl, "wickets"]} wickets
+- **Toss:** captains chose to field first {fielded:.0f}% of the time, and the toss winner won {toss_pct:.1f}% of decided matches
+""")
+    st.caption("Figures follow the season selected in the sidebar.")
 
 with teams_tab:
     names = sorted(set(matches["team1"]) | set(matches["team2"]))
@@ -220,3 +239,7 @@ with compare_tab:
         st.caption("Total runs each batter has scored up to each over of an innings.")
     else:
         st.info("Choose at least one batter.")
+
+st.divider()
+st.caption("Data: Cricsheet (Open Data Commons Attribution License). "
+           "Super overs are excluded from player statistics.")
