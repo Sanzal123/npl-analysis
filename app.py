@@ -241,5 +241,20 @@ with compare_tab:
         st.info("Choose at least one batter.")
 
 st.divider()
+st.subheader("Win probability: season 3 chases")
+if Path("data/win_probability.csv").exists():
+    wp = pd.read_csv("data/win_probability.csv")
+    pick = st.selectbox("Match", sorted(wp["match"].unique()))
+    one = wp[wp["match"] == pick].copy()
+    one["overs"] = one["ball"] / 6
+    fig = px.line(one, x="overs", y="win_probability", range_y=[0, 100],
+                  labels={"overs": "Overs bowled", "win_probability": "Win chance (%)"},
+                  title=f'{one["chasing_team"].iloc[0]} chasing')
+    fig.add_hline(y=50, line_dash="dash")
+    st.plotly_chart(fig, use_container_width=True)
+    st.caption("Logistic regression trained on seasons 1 and 2. On season 3: "
+               "74.0% accuracy, Brier score 0.156 (baseline 0.251).")
+
+st.divider()
 st.caption("Data: Cricsheet (Open Data Commons Attribution License). "
            "Super overs are excluded from player statistics.")
